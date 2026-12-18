@@ -28,10 +28,20 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v4
       
+      # Publish only the web page; plans and notes stay in the repo.
+      - name: Collect site files
+        run: |
+          mkdir -p _site/assets
+          cp -r index.html css js _site/
+          cp -r assets/icons assets/images _site/assets/
+          rm -f _site/assets/icons/favicon.zip _site/assets/images/*.md
+          find _site -name .DS_Store -delete
+          if [ -f CNAME ]; then cp CNAME _site/; fi
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: '_site'
       
       - name: Deploy to GitHub Pages
         id: deployment
