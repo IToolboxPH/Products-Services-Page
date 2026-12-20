@@ -1,18 +1,3 @@
 # GitHub Pages publishes only the web page (index.html, css, js, assets).
-# Plans, notes and product folders stay in the repo but off the site.
 exclude:
   - README.md
-  - README2.md
-  - SETUP_GUIDE.md
-  - UPDATES_FEB_18_2026.md
-  - config.yaml
-  - docs
-  - partnerships
-  - products-and-services
-  - social-impact
-  - assets/README.md
-  - assets/LOGO_INSTRUCTIONS.md
-  - assets/SAVE_LOGO_HERE.md
-  - assets/config.yaml
-  - assets/images/PARTNER_LOGOS_INSTRUCTIONS.md
-  - assets/icons/favicon.zip
